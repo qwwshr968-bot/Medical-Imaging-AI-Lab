@@ -1,0 +1,53 @@
+{
+  "activation": "PRELU",
+  "amp": true,
+  "ap_flip": false,
+  "batch": 8,
+  "channels": [
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "epochs": 50,
+  "hu": [
+    -150,
+    250
+  ],
+  "in_channels": 1,
+  "intensity_delta": 0.04,
+  "loss": "DiceCE",
+  "loss_options": {
+    "include_background": false,
+    "lambda_ce": 1.0,
+    "lambda_dice": 1.0,
+    "softmax": true,
+    "to_onehot_y": true
+  },
+  "lr": 0.0001,
+  "model": "MONAI 2D U-Net",
+  "noise": 0.01,
+  "norm": "INSTANCE",
+  "num_res_units": 1,
+  "optimizer": "AdamW",
+  "out_channels": 2,
+  "patience": 10,
+  "positive_fraction": 0.65,
+  "prediction_threshold": 0.5,
+  "rotation_deg": 8,
+  "sampling": "unique_then_replacement",
+  "scale_delta": 0.08,
+  "seed": 42,
+  "selection_metric": "mean_case_foreground_dice",
+  "size": 256,
+  "slices_per_case": 32,
+  "spatial_dims": 2,
+  "strides": [
+    2,
+    2,
+    2,
+    2
+  ],
+  "weight_decay": 0.01
+}

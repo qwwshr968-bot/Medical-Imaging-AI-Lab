@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>基于 2D U-Net 的全肝自动分割 | Medical Imaging AI Lab</title><link rel="stylesheet" href="style.css"></head>
+<body><header><strong>Medical Imaging AI Lab</strong><nav aria-label="Language"><a lang="en" href="index.html">English</a><a lang="zh-Hans" href="zh.html">简体中文</a><a lang="ja" href="ja.html">日本語</a></nav></header>
+<main><p class="label">Baseline 001 · 07 Dec 2026</p><h1>基于 2D U-Net 的全肝自动分割</h1><p class="lead">医学影像本科生主导的研究项目，使用公开肝脏 CT，结合自动分割、原始空间质量控制与可复现实验管理。</p>
+<section class="score"><div><strong>0.9116</strong>最佳平均 Dice</div><div><strong>12</strong>最佳轮次</div><div><strong>19</strong>内部验证病例</div></section>
+<section><h2>阶段性结果</h2><p>本次 Baseline 001 快照记录了 12 个完整轮次。20 例封存病例用于后续独立评价。</p><figure><img src="assets/performance.png" alt="已完成轮次的 Dice、IoU、精确率与召回率"><figcaption>Baseline 001 · 内部验证病例</figcaption></figure></section>
+<section><h2>研究设计</h2><p>固定划分为 92 例训练、19 例内部验证、20 例封存测试。采用 MONAI 2D U-Net、DiceCE、AdamW、256×256 轴位输入和 CUDA 混合精度。</p></section>
+<section><h2>科研工作站</h2><p>在三平面浏览 CT 和标签，核对冻结训练配置，跟踪独立运行的训练任务，逐病例评价，并将掩膜导出到原始图像网格。操作界面支持英文、简体中文和日文。</p></section>
+<section><h2>项目材料</h2><ul><li><a href="assets/Executive_Summary_EN.pdf">英文摘要</a></li><li><a href="assets/baseline_epochs.csv">逐轮数据</a></li></ul></section>
+</main><footer><a href="https://doi.org/10.1038/s41467-022-30695-9">The Medical Segmentation Decathlon</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">Dataset CC BY-SA 4.0</a></footer></body></html>
