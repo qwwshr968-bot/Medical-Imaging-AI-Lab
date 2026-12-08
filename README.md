@@ -4,7 +4,11 @@
 
 [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-An undergraduate-led research workstation for liver CT, with tools for spatial inspection, case-level validation, training and native-grid inference. AI coding agents assisted software implementation. Baseline 001 reached a best mean Dice of **0.9116 at epoch 12 on 19 internal validation cases**, following **0.9082 at epoch 10**. The fixed split is 92 train, 19 validation and 20 sealed holdout cases.
+An undergraduate-led study evaluated a locked 2D U-Net on all 20 held-out MSD Task03 Liver cases. Mean test Dice was **0.9188** (case-bootstrap 95% CI 0.8631–0.9502). Epoch 40 maximized mean Dice on the 19 validation cases (**0.9335**). The fixed split was 92/19/20. This was an internal holdout from the same dataset. External multicenter validation remains open.
+
+## Final held-out results
+
+[Test protocol](docs/assets/final/TEST_PROTOCOL.md) · [Executive summary](docs/assets/final/Executive_Summary_EN.pdf) · [Portfolio](docs/assets/final/Research_Project_Portfolio_EN.pdf) · [Metrics](docs/assets/final/test_summary.csv)
 
 ## Reproduce the local environment
 
@@ -23,5 +27,5 @@ Run `start_app.bat` and select 中文, English or 日本語. The nine pages supp
 
 Reproduction settings are in `configs/baseline.yaml` and the completed run's frozen `config.yaml`. The formal runner `python -m scripts.baseline001` starts training. `--resume path/to/last_checkpoint.pt` resumes a separately authorized experiment with the existing model and optimizer states. Source release excludes weights, so reproducing a checkpoint requires running the protocol or obtaining an authorized checkpoint separately.
 
-Data source: Antonelli et al., [The Medical Segmentation Decathlon](https://doi.org/10.1038/s41467-022-30695-9). Dataset and adapted CT panels: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Results are preliminary research findings on an internal model-selection cohort.
+Data source: Antonelli et al., [The Medical Segmentation Decathlon](https://doi.org/10.1038/s41467-022-30695-9). Dataset and adapted CT panels: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 

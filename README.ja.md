@@ -4,7 +4,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-医学画像を学ぶ学部生が研究設計、画像の品質確認、結果の解釈を主導し、AI コーディングエージェントがソフトウェア実装を支援しました。公開データ MSD Task03 Liver を用い、症例単位で学習92例、内部検証19例、保留テスト20例に固定分割しました。内部検証19例の平均 Dice は第10エポックで **0.9082**、第12エポックで最高の **0.9116** を記録しました。保留テストの評価は未実施です。
+MSD Task03 Liver の固定保留テスト全20例で、事前に固定した2D U-Netを評価しました。テスト平均 Dice は **0.9188**（症例単位のブートストラップ95% CI 0.8631–0.9502）でした。検証19例の平均 Dice が最高（**0.9335**）となった第40エポックを採用しました。分割は学習92例・検証19例・テスト20例です。同一データセット内の保留評価であり、外部多施設での検証は今後の課題です。
+
+## 保留テストの最終結果
+
+[Test protocol](docs/assets/final/TEST_PROTOCOL.md) · [Executive summary](docs/assets/final/Executive_Summary_EN.pdf) · [Portfolio](docs/assets/final/Research_Project_Portfolio_EN.pdf) · [Metrics](docs/assets/final/test_summary.csv)
 
 ## 再現手順
 

@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2D U-Net による全肝自動セグメンテーション | Medical Imaging AI Lab</title><link rel="stylesheet" href="style.css"></head>
 <body><header><strong>Medical Imaging AI Lab</strong><nav aria-label="Language"><a lang="en" href="index.html">English</a><a lang="zh-Hans" href="zh.html">简体中文</a><a lang="ja" href="ja.html">日本語</a></nav></header>
-<main><p class="label">Baseline 001 · 07 Dec 2026</p><h1>2D U-Net による全肝自動セグメンテーション</h1><p class="lead">医学画像を学ぶ学部生が主導した研究です。公開肝臓CTを使用し、セグメンテーション、元の画像空間での品質確認、再現可能な実験管理を行います。</p>
-<section class="score"><div><strong>0.9116</strong>最高平均 Dice</div><div><strong>12</strong>最良エポック</div><div><strong>19</strong>内部検証症例</div></section>
-<section><h2>予備的な結果</h2><p>このスナップショットには Baseline 001 の 12 エポックが含まれます。保留テスト20例は別の評価に使用します。</p><figure><img src="assets/performance.png" alt="エポック別のDice、IoU、適合率、再現率"><figcaption>Baseline 001 · 内部検証症例</figcaption></figure></section>
+<main><p class="label">Baseline 001 · 08 Dec 2026</p><h1>2D U-Net による全肝自動セグメンテーション</h1><p class="lead">医学画像を学ぶ学部生が主導した研究です。公開肝臓CTを使用し、セグメンテーション、元の画像空間での品質確認、再現可能な実験管理を行います。</p>
+<section class="score"><div><strong>0.9188</strong>テスト平均 Dice</div><div><strong>0.9335</strong>検証 Dice</div><div><strong>20</strong>テスト症例</div></section>
+<section><h2>保留テストの最終結果</h2><p>MSD Task03 Liver の固定保留テスト全20例で、事前に固定した2D U-Netを評価しました。テスト平均 Dice は 0.9188（症例単位のブートストラップ95% CI 0.8631–0.9502）でした。検証19例の平均 Dice が最高（0.9335）となった第40エポックを採用しました。分割は学習92例・検証19例・テスト20例です。同一データセット内の保留評価であり、外部多施設での検証は今後の課題です。</p><figure><img src="assets/final/validation_vs_test.png" alt="保留テストの最終結果"><figcaption>検証 Dice (n = 19) / テスト平均 Dice (n = 20)</figcaption></figure></section>
 <section><h2>研究デザイン</h2><p>症例単位で学習92例、内部検証19例、保留テスト20例に固定分割しました。MONAI 2D U-Net、DiceCE、AdamW、256×256 横断入力、CUDA混合精度を使用しました。</p></section>
 <section><h2>研究用ワークステーション</h2><p>CTと参照ラベルの三断面表示、固定学習設定の確認、独立した学習ジョブの追跡、症例別評価、元の画像グリッドへのマスク出力を備えています。英語・簡体字中国語・日本語の操作画面があります。</p></section>
-<section><h2>研究資料</h2><ul><li><a href="assets/Executive_Summary_EN.pdf">英文要約</a></li><li><a href="assets/baseline_epochs.csv">エポック別データ</a></li></ul></section>
+<section><h2>研究資料</h2><ul><li><a href="assets/final/Research_Project_Portfolio_EN.pdf">英語版ポートフォリオ</a></li><li><a href="assets/final/Executive_Summary_EN.pdf">英語要約</a></li><li><a href="assets/final/TEST_PROTOCOL.md">テスト計画</a></li><li><a href="assets/final/test_summary.csv">テスト統計</a></li><li><a href="assets/final/training_history.csv">学習記録</a></li></ul></section>
 </main><footer><a href="https://doi.org/10.1038/s41467-022-30695-9">The Medical Segmentation Decathlon</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">Dataset CC BY-SA 4.0</a></footer></body></html>

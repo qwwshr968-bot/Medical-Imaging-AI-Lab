@@ -1,0 +1,28 @@
+{
+  "run": "20261207-110851-baseline-cb6b14",
+  "training_commit": "cfc57d03978334187b82f13fabf34c1839451a58",
+  "source_sha256": {
+    "app.py": "fff80acb9e34bd5f6f38ea408185f5d3b62171fdc3cb319bcfa45e54244ab0e9",
+    "configs/baseline.yaml": "c1d4167b2c40af54f30639dfe89fb731af3e129ee57912991c8d363a28ecf8ab",
+    "src/baseline.py": "f97e4d97e72a8404eceabc10c34e35f83f3052d21a5ce36ddce331933f961084",
+    "src/evaluation.py": "5e23cc3f38ba3d798ccb2ddc53c3561c8d2d556560ddc5f15db3352eb91a01b4",
+    "src/experiment.py": "81874b9ec31002244acbddc54585c79ac5bb1d851018199356845ef1fd4ad941",
+    "src/explorer.py": "b3c73c6f464218428636be9ce7091f908e28b914fc0b294cef642754f5bcec29",
+    "src/final_portfolio.py": "d7dd3b3d22091b793ae6d5e9ffd4bb9fad201032aed608fd3d464d31c98dfa34",
+    "src/imaging.py": "63a58bbdd2e878bbd00838a1852219198f3750632fb0fa0b0a25686124bcae3f",
+    "src/preparation.py": "26f1a92b7df7c490d6d03d969b626b5df7012e70064659e67f32306cae6e5f2a",
+    "src/training.py": "356943dda1d64cf79d62ebacb5fcd79b4f5cbf6c6ef79d1d93e5318bdf590122",
+    "src/ui_language.py": "f9e137a55b2d51ed96caabde34a50c7cb14d8e95dc0cbd6fdfff4b4ab4bb5aed",
+    "scripts/baseline001.py": "0cefa3c661820e3cc5859aefa19cfd8c78c5d856bb6ed57de3e5994f80cf2ab0"
+  },
+  "evaluator_sha256": "2fea1222385c83ccd1e4daa6a575cbd90ffc7fab18d3268ece73f339ac36f930",
+  "completed_epochs": 40,
+  "best_epoch": 40,
+  "best_mean_validation_dice": 0.9335348080353786,
+  "checkpoint": "best_checkpoint.pt",
+  "best_sha256": "0bebcad14465eafe99808b182003ed06c8a0ceddf379a9ffbfc072d902bd5561",
+  "last_sha256": "1747ea346773440cdda27320935bd7a160b156c001535f68fc8c632088dcd70a",
+  "config_sha256": "a3d704d25da0db126cee96c15e98dd0156aa685863052050034185ef04734e5a",
+  "split_sha256": "53b5bdfc6b2715e675bc2182cd0bfc4774db3257274be111c3fc68f7678a6960",
+  "locked_at": "2026-12-08T13:26:42+08:00"
+}
